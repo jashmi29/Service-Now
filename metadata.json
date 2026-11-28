@@ -1,0 +1,6 @@
+{
+  "name": "ServiceNow Enterprise Login",
+  "description": "Professional ServiceNow IT Service Management portal with Active Work Queue, complete Incident Form, and tabbed Service Request workflow supporting REQ, RITM, and SCTASK views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
